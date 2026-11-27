@@ -11,7 +11,10 @@ type OrderRow = Required<OrderData> & {
 };
 
 function toOrder(row: OrderRow): Order {
-    return Order.restore(row);
+    return Order.restore({
+        ...row,
+        order_date: new Date(row.order_date).toISOString().slice(0, 10),
+    });
 }
 
 function toRow(order: Order) {

@@ -13,7 +13,7 @@ export class Order {
     private id: string | undefined;
     private customerId: string;
     private sellerId: string;
-    private orderDate: string | undefined;
+    private orderDate:  string | undefined;
     private status: string;
     private total: number;
     private active: boolean;
